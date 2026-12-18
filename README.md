@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a0a2e,100:00ff9c&height=200&section=header&text=Portfolio&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=CTF%20WRITE-UPS%20%26%20LAB%20NOTES&descSize=18&descAlignY=60&animation=fadeIn" alt="Portfolio banner" width="100%">
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=620&lines=%24+cat+portfolio.md;Web+application+security;Recon+%2F+Analysis+%2F+Reporting;Every+dead+end+is+documented)](https://github.com/Proceed4me)
 
 ![Focus](https://img.shields.io/badge/FOCUS-WEB%20SECURITY-0d0d0d?style=for-the-badge&logo=owasp&logoColor=00ff9c)
