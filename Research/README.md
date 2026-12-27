@@ -25,7 +25,7 @@ flowchart LR
 
 | Entry | Status |
 |---|---|
-| [CVE-2026-160097](CVE-Analysis/CVE-2026-160097.md) | 🚧 In progress |
+| [CVE-2026-160097](CVE-Analysis/CVE-2026-160097.md) | ✅ Done |
 | [CVE-2026-160405](CVE-Analysis/CVE-2026-160405.md) | 🚧 In progress |
 | [CVE-2026-160406](CVE-Analysis/CVE-2026-160406.md) | 🚧 In progress |
 
